@@ -412,3 +412,20 @@
     font-size: .64rem;
   }
 }
+
+
+/* Standard desktop: keep the opening hero visually connected at everyday window widths. */
+@media (min-width: 1050px) and (max-width: 1800px) {
+  .hero .content {
+    width: min(calc(100% - 128px), 1320px);
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1.08fr) minmax(420px, .82fr);
+    gap: 64px;
+  }
+
+  .hero h1 {
+    max-width: 720px;
+  }
+}
