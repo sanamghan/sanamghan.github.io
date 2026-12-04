@@ -415,7 +415,7 @@
 
 
 /* Standard desktop: keep the opening hero visually connected at everyday window widths. */
-@media (min-width: 1050px) and (max-width: 1800px) {
+@media (min-width: 1050px) and (max-width: 3600px) {
   .hero .content {
     width: min(calc(100% - 128px), 1320px);
   }
